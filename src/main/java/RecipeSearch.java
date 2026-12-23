@@ -62,6 +62,7 @@ public class RecipeSearch {
         else {
            // alternate
            file = "recipes.txt";
+           book.readFile(file);
            System.out.println("");
            System.out.println("Does not exist. Default file used : recipe.txt");
             System.out.println("Commands:\nlist - lists the recipes\nstop - stops the program");
